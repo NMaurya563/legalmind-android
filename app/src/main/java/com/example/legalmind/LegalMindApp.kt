@@ -1,0 +1,11 @@
+package com.example.legalmind
+
+import android.app.Application
+import com.tom_roush.pdfbox.android.PDFBoxResourceLoader
+
+class LegalMindApp : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        PDFBoxResourceLoader.init(this)
+    }
+}

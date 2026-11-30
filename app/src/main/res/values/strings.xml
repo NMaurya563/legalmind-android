@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">LegalMind</string>
+    <string name="legal_mind">LEGALMIND</string>
+    <string name="excellence_tagline">Excellence in Jurisprudence</string>
+    <string name="premium_legal_assistant">Your Premium Legal Assistant</string>
+
+    <!-- Auth Strings -->
+    <string name="sign_in">SIGN IN</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="create_account">CREATE ACCOUNT</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="sign_in_as">Sign in as:</string>
+    <string name="select_membership">Select Membership:</string>
+    <string name="lawyer">Lawyer</string>
+    <string name="client">Client</string>
+    <string name="judge">Judge</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+    <string name="join_the_practice">Join the Practice</string>
+    <string name="secure_access_msg">Secure Access for Legal Professionals</string>
+    <string name="start_journey_msg">Start your legal journey today</string>
+
+    <!-- Dashboard Strings -->
+    <string name="welcome_back">Welcome Back, 👋</string>
+    <string name="legal_workspace_ready">Your legal workspace is ready.</string>
+    <string name="new_consultation">New Consultation</string>
+    <string name="consultation_desc">Get AI-powered legal analysis and connect with top-tier counsel instantly.</string>
+    <string name="start_new_matter">START NEW MATTER</string>
+    <string name="active_files">Active Files</string>
+    <string name="ai_engine">AI Engine</string>
+    <string name="predictions">Predictions</string>
+    <string name="alerts">Alerts</string>
+    <string name="status_updates">Status Updates</string>
+    <string name="counsel">Counsel</string>
+    <string name="legal_experts">Legal Experts</string>
+    <string name="sign_out">SIGN OUT</string>
+    <string name="legal_mind_encrypted">LegalMind Official • End-to-End Encrypted</string>
+
+    <string name="judicial_workspace">Judicial Workspace</string>
+    <string name="honorable_justice_welcome">Honorable Justice, 👋</string>
+    <string name="judicial_motto">Upholding integrity through modern insights.</string>
+    <string name="judicial_queue">⚡ Judicial Queue</string>
+    <string name="judicial_queue_desc">Review urgent filings and manage court proceedings with AI-enhanced dockets.</string>
+    <string name="open_chambers">OPEN CHAMBERS</string>
+    <string name="docket">Docket</string>
+    <string name="all_filings">All Filings</string>
+    <string name="priority">Priority</string>
+    <string name="categorize">Categorize</string>
+    <string name="schedule">Schedule</string>
+    <string name="court_dates">Court Dates</string>
+    <string name="orders">Orders</string>
+    <string name="final_decrees">Final Decrees</string>
+    <string name="adjourn_session">ADJOURN SESSION</string>
+    <string name="legal_mind_security">LegalMind Official • Supreme Security</string>
+
+    <string name="counsel_chambers">Counsel Chambers</string>
+    <string name="respected_counselor_welcome">Respected Counselor, 👋</string>
+    <string name="lawyer_motto">Excellence in practice, powered by AI.</string>
+    <string name="active_litigation">Active Litigation</string>
+    <string name="litigation_desc">Streamline your casework and provide real-time digital updates to your clients.</string>
+    <string name="manage_docket">MANAGE DOCKET</string>
+    <string name="litigation">Litigation</string>
+    <string name="cause_list">Cause List</string>
+    <string name="hearings">Hearings</string>
+    <string name="messages">Messages</string>
+    <string name="updates">Updates</string>
+    <string name="profile">Profile</string>
+    <string name="manage">Manage</string>
+    <string name="exit_chambers">EXIT CHAMBERS</string>
+    <string name="legal_mind_lawyer">LegalMind Official • Counselor Edition</string>
+    <string name="modern_justice_engine">v1.0 • Modern Justice Engine</string>
+    <string name="case_management">Case Management</string>
+    <string name="file_new_matter">File New Matter</string>
+    <string name="case_title">Case Title</string>
+    <string name="client_name">Client Name</string>
+    <string name="case_type_hint">Case Type (e.g. Criminal, Civil)</string>
+    <string name="brief_description">Brief Description</string>
+    <string name="save_case_record">SAVE CASE RECORD</string>
+    <string name="active_dockets">Active Dockets</string>
+
+    <string name="respected_counselor">Respected Counselor</string>
+    <string name="honorable_justice">Honorable Justice</string>
+    <string name="valued_client">Valued Client</string>
+    <string name="legal_portfolio">Legal Portfolio</string>
+    <string name="chambers_initialization">Initialization Complete</string>
+    <string name="proceed_to_chambers">PROCEED TO CHAMBERS</string>
+
+    <!-- Feature Strings -->
+    <string name="legal_intelligence">Legal Intelligence</string>
+    <string name="dockets">Dockets</string>
+    <string name="no_active_litigation">No active litigation found</string>
+    <string name="refresh_docket">REFRESH DOCKET</string>
+    <string name="archived_documents">Archived Documents</string>
+    <string name="discovery_elite_directory">Elite Directory</string>
+    <string name="find_your_advocate">Find Your Advocate</string>
+    <string name="connect_with_experts">Connect with specialized legal experts</string>
+    <string name="search_lawyers_hint">Search by name or specialty...</string>
+    <string name="filter">FILTER</string>
+    <string name="years_experience">%1$s Years Exp.</string>
+    <string name="counsel_profile">Counsel Profile</string>
+    <string name="professional_credentials">Professional Credentials</string>
+    <string name="area_of_practice">Area of Practice</string>
+    <string name="practice_specialty_helper">e.g. Constitutional Law, Intellectual Property</string>
+    <string name="years_of_practice">Years of Practice</string>
+    <string name="yrs">YRS</string>
+    <string name="update_official_record">UPDATE OFFICIAL RECORD</string>
+    <string name="profile_verification_note">Verification Note: Changes to your profile may take up to 24 hours to be verified and reflected in the directory.</string>
+    <string name="ai_forensic_analysis">AI Forensic Analysis</string>
+    <string name="prediction_desc">Predictive outcome analysis based on deep neural processing of judicial precedents.</string>
+    <string name="upload_dossier">UPLOAD CASE DOSSIER (.PDF)</string>
+    <string name="execute_analysis">EXECUTE ANALYSIS</string>
+    <string name="verdict_projection">VERDICT PROJECTION</string>
+    <string name="awaiting_computation">Awaiting computational sequence...</string>
+    <string name="confidence_level">Confidence Level: %1$s</string>
+    <string name="ai_disclaimer">Disclaimer: AI analysis is for informational purposes and does not constitute formal legal advice.</string>
+    <string name="no_active_litigation_desc">Your legal filings and documents will appear here once processed.</string>
+
+    <!-- Menu Strings -->
+    <string name="action_profile">Profile</string>
+    <string name="action_settings">Settings</string>
+</resources>
